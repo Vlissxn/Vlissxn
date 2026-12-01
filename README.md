@@ -2,7 +2,7 @@
 
   <img src="Skeleton-hacking.gif" width="280" alt="Skeleton hacking on a laptop" />
 <br>
-  <b>アリス</b>
+  <b> <kbd>アリス</kbd> </b>
   <samp>
     <br>
   Hi there! I'm <b> Alisson Oliveira👋</b>
