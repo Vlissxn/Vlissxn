@@ -8,8 +8,6 @@
   Hi there! I'm <b> Alisson Oliveira👋</b>
   </samp>
 
-</div>
-
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=B45CFF&center=true&vCenter=true&width=700&lines=Cybersecurity+Enthusiast;Blue+Team+%7C+Web+Security;Security+Monitoring+%26+Analysis;Learning+%E2%80%A2+Building+%E2%80%A2+Securing;Be+welcome%21" alt="Cybersecurity animated introduction" />
 
   <p>Cybersecurity | Blue Team | Web Application Security</p>
