@@ -6,6 +6,7 @@
   <h3>Cybersecurity | Blue Team | Web Application Security</h3>
 </div>
 
+
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=39D5A5&center=true&vCenter=true&width=700&lines=Cybersecurity+Enthusiast;Blue+Team+%7C+Web+Security;Security+Monitoring+%26+Analysis;Learning+%E2%80%A2+Building+%E2%80%A2+Securing" alt="Typing SVG" />
 </div>
