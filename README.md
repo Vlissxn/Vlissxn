@@ -126,10 +126,19 @@ Meu objetivo é transformar o aprendizado contínuo em experiência prática, pr
 
 ## 📫 Contact
 
-- **LinkedIn:** [linkedin.com/in/alissxn](https://www.linkedin.com/in/alissxn/)
-- **Email:** [alisson.bernardesss@gmail.com](mailto:alisson.bernardesss@gmail.com)
-- **GitHub:** [github.com/Vlissxn](https://github.com/Vlissxn)
-- **Cybersecurity Labs:** [github.com/Vlissxn/cybersecurity-labs](https://github.com/Vlissxn/cybersecurity-labs)
+<div align="center">
+
+<a href="https://www.linkedin.com/in/alissxn/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:alisson.bernardesss@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/Vlissxn/cybersecurity-labs">
+  <img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Cybersecurity Portfolio" />
+</a>
+
+</div>
 
 ---
 
