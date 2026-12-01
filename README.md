@@ -2,7 +2,7 @@
   <h1>Hi, I'm Alissxn 👋</h1>
 </div>
 
-<img align="right" src="Assets/Skeleton-hacking.gif" width="180" alt="Skeleton hacking on a laptop" />
+<img align="right" src="Skeleton-hacking.gif" width="180" alt="Skeleton hacking on a laptop" />
 
 <div align="center">
   <h3>Cybersecurity | Blue Team | Web Application Security</h3>
