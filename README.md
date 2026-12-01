@@ -1,16 +1,16 @@
 <div align="center">
-  <h1>Hi, I'm Alissxn 👋</h1>
-</div>
 
-<img align="right" src="Skeleton-hacking.gif" width="180" alt="Skeleton hacking on a laptop" />
+  <img src="Skeleton-hacking.gif" width="280" alt="Skeleton hacking on a laptop" />
 
-<div align="center">
-  <h3>Cybersecurity | Blue Team | Web Application Security</h3>
-</div>
+  <h1>アリス</h1>
+  <h3>Hi there! I'm Alissxn</h3>
 
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=B45CFF&center=true&vCenter=true&width=700&lines=Cybersecurity+Enthusiast;Blue+Team+%7C+Web+Security;Security+Monitoring+%26+Analysis;Learning+%E2%80%A2+Building+%E2%80%A2+Securing;Be+welcome%21" alt="Cybersecurity animated introduction" />
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=39D5A5&center=true&vCenter=true&width=700&lines=Cybersecurity+Enthusiast;Blue+Team+%7C+Web+Security;Security+Monitoring+%26+Analysis;Learning+%E2%80%A2+Building+%E2%80%A2+Securing" alt="Typing SVG" />
+  <h2><span style="color:#B45CFF">Be welcome!</span></h2>
+
+  <p>Cybersecurity | Blue Team | Web Application Security</p>
+
 </div>
 
 <p align="center">
