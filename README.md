@@ -14,13 +14,9 @@
   Developing practical skills in cybersecurity through hands-on learning, technical experimentation, and continuous improvement.
 </p>
 
----
-
 ## 🇧🇷 Sobre mim
 
 Construindo minha trajetória em Cybersecurity, com interesse em segurança defensiva, segurança de aplicações e infraestrutura. Utilizo laboratórios práticos para desenvolver habilidades, testar ferramentas e compartilhar meu aprendizado.
-
----
 
 ## 🧰 Technologies & Tools
 
@@ -48,7 +44,6 @@ Construindo minha trajetória em Cybersecurity, com interesse em segurança defe
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 </div>
----
 
 ## 🚀 Projects
 
@@ -58,22 +53,15 @@ Construindo minha trajetória em Cybersecurity, com interesse em segurança defe
 
 </div>
 
----
-
 ## 📫 Contact
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/alissxn/" style="display:inline-block; text-decoration:none; line-height:0; border:0;">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" style="display:block; border:0;" />
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alissxn/)
 &nbsp;&nbsp;
-<a href="mailto:alisson.bernardesss@gmail.com" style="display:inline-block; text-decoration:none; line-height:0; border:0;">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" style="display:block; border:0;" />
-</a>
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alisson.bernardesss@gmail.com)
 
 </div>
----
 
 <div align="center">
 
