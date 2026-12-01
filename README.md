@@ -22,9 +22,9 @@ Construindo minha trajetória em Cybersecurity, com interesse em segurança defe
 
 ---
 
+## 🧰 Technologies & Tools
+
 <div align="center">
-  <h2>🧰 Technologies & Tools</h2>
-</div>
 
 **Security & Monitoring**
 
@@ -47,6 +47,7 @@ Construindo minha trajetória em Cybersecurity, com interesse em segurança defe
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
+</div>
 ---
 
 ## 🚀 Projects
