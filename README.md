@@ -98,9 +98,9 @@ A practical web security lab using OWASP Juice Shop as an intentionally vulnerab
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Vlissxn&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Vlissxn&theme=github_dark" alt="GitHub statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vlissxn&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vlissxn&theme=github_dark" alt="Most used languages" />
 
 <img src="https://streak-stats.demolab.com?user=Vlissxn&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 
