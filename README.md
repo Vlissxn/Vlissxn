@@ -1,7 +1,7 @@
 <div align="center">
 
   <img src="Skeleton-hacking.gif" width="280" alt="Skeleton hacking on a laptop" />
-
+<br>
   <kbd>アリス</kbd>
   <h2>Hi there! I'm Alissxn 👋</h2>
 
