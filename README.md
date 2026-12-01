@@ -1,20 +1,20 @@
 # Hi, I'm Vlissxn 👋
 
-### Cybersecurity | Blue Team | IT Infrastructure
+### Cybersecurity | Blue Team | Web Application Security | IT Infrastructure
 
-Building practical skills in Cybersecurity through hands-on labs, technical projects, and continuous learning.
+Building practical cybersecurity skills through hands-on labs, technical projects, and continuous learning.
 
-I’m particularly interested in Security Operations, SIEM, Threat Detection, Network Security, and Linux infrastructure.
+My interests include defensive security, security monitoring, vulnerability assessment, network security, and Linux infrastructure.
 
 ---
 
 ## 🛡️ About Me
 
-- 🔐 Focused on Cybersecurity and Blue Team operations.
-- 🖥️ Exploring SIEM, security monitoring, and incident detection.
-- 🐧 Working with Linux, Windows, and Docker environments.
-- 🧪 Building practical cybersecurity labs and documenting technical findings.
-- 📚 Continuously learning and developing my technical skills.
+- Focused on developing a career in Cybersecurity.
+- Exploring both defensive security and web application security.
+- Building practical labs to understand security tools, vulnerabilities, and monitoring techniques.
+- Working with Linux, Windows, Docker, and virtualization environments.
+- Documenting technical experiments, findings, and learning progress.
 
 ## 🧰 Technologies & Tools
 
@@ -25,68 +25,95 @@ I’m particularly interested in Security Operations, SIEM, Threat Detection, Ne
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
 ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white)
 
-**Infrastructure & Systems**
+**Systems & Infrastructure**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 
-**Development & Tools**
+**Development & Version Control**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🔹 Cybersecurity Labs
-Hands-on cybersecurity studies, practical experiments, and technical documentation.
+
+A collection of hands-on cybersecurity experiments, technical studies, and documented lab environments.
+
+**Activities include:**
+- Deploying OWASP Juice Shop in a local Docker environment.
+- Performing web application security testing with OWASP ZAP.
+- Analyzing scan results and documenting security findings.
+- Maintaining technical documentation and lab evidence.
 
 [View Repository](https://github.com/Vlissxn/cybersecurity-labs)
 
-### 🔹 Mini SOC — Wazuh
-A practical Security Operations Center lab focused on SIEM deployment, log monitoring, and security event analysis.
+### 🔹 Mini SOC — Wazuh SIEM
 
-*Project in development.*
+A home lab focused on learning Security Operations Center workflows and centralized security monitoring.
 
-### 🔹 Web Application Security
-Security testing and vulnerability analysis using OWASP Juice Shop, OWASP ZAP, and Burp Suite.
+**Implemented so far:**
+- Wazuh 4.14.11 deployed with Docker.
+- Wazuh agent connected to the manager.
+- Ubuntu/WSL log collection configured.
+- Initial security events monitored through the Wazuh dashboard.
 
-*Practical lab in development.*
+**Status:** In development.
+
+### 🔹 Web Application Security — OWASP Juice Shop
+
+A practical web security lab using OWASP Juice Shop as an intentionally vulnerable application.
+
+**Activities performed:**
+- Local deployment using Docker.
+- Security scanning with OWASP ZAP.
+- Analysis of detected findings, including two medium-severity alerts and one informational alert.
+- Evidence collection for technical documentation.
+
+**Status:** Initial testing completed; further analysis and documentation ongoing.
 
 ---
 
 ## 📚 Currently Learning
 
-- Security Operations Center (SOC)
-- SIEM & Security Event Analysis
-- MITRE ATT&CK Framework
-- Incident Response & Threat Detection
-- Network Security
-- Linux & Python for Cybersecurity
+- Cybersecurity fundamentals and security assessment.
+- SOC operations and SIEM analysis.
+- MITRE ATT&CK Framework.
+- Incident response and threat detection.
+- Web application security and OWASP Top 10.
+- Network security.
+- Linux and Python for cybersecurity.
 
 ---
 
 ## 🇧🇷 Sobre mim
 
-Sou estudante e profissional em desenvolvimento na área de Tecnologia da Informação, direcionando minha carreira para Cybersecurity.
+Estou direcionando minha carreira para Cybersecurity, buscando desenvolver uma base técnica abrangente em segurança defensiva, segurança de aplicações e infraestrutura.
 
-Meu foco está em Segurança Defensiva (Blue Team), operações SOC, monitoramento de eventos, infraestrutura e análise de vulnerabilidades.
+Tenho utilizado laboratórios práticos para explorar ferramentas, analisar eventos, identificar vulnerabilidades e documentar resultados.
 
-Utilizo laboratórios práticos para desenvolver habilidades técnicas, documentar experimentos e construir um portfólio baseado em experiências reais.
+Meu objetivo é transformar o aprendizado contínuo em experiência prática, projetos documentados e evolução profissional na área de Segurança da Informação.
 
-Acredito que a melhor forma de aprender segurança é praticando, documentando e compartilhando conhecimento.
+---
+
+## 📫 Contact
+
+- **LinkedIn:** [linkedin.com/in/alissxn](https://www.linkedin.com/in/alissxn/)
+- **Email:** [alisson.bernardesss@gmail.com](mailto:alisson.bernardesss@gmail.com)
+- **GitHub:** [github.com/Vlissxn](https://github.com/Vlissxn)
+- **Cybersecurity Labs:** [github.com/Vlissxn/cybersecurity-labs](https://github.com/Vlissxn/cybersecurity-labs)
 
 ---
 
 <div align="center">
 
 **Learning by doing. Securing by understanding.**
-
-[GitHub](https://github.com/Vlissxn) · [Cybersecurity Labs](https://github.com/Vlissxn/cybersecurity-labs)
 
 </div>
