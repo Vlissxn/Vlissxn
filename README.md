@@ -1,4 +1,6 @@
-# Hi, I'm Vlissxn 👋
+<div align="center">
+  <h1>Hi, I'm Vlissxn 👋</h1>
+</div>
 
 <div align="center">
   <h3>Cybersecurity | Blue Team | Web Application Security</h3>
@@ -20,7 +22,9 @@ Construindo minha trajetória em Cybersecurity, com interesse em segurança defe
 
 ---
 
-## 🧰 Technologies & Tools
+<div align="center">
+  <h2>🧰 Technologies & Tools</h2>
+</div>
 
 **Security & Monitoring**
 
