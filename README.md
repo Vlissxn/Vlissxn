@@ -22,6 +22,7 @@
 ## 🇧🇷 Sobre mim
 
 Construindo minha trajetória em Cybersecurity, com interesse em segurança defensiva, segurança de aplicações e infraestrutura. Utilizo laboratórios práticos para desenvolver habilidades, testar ferramentas e compartilhar meu aprendizado.
+<br>
 
 ## 🧰 Technologies & Tools
 
