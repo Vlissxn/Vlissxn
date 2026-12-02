@@ -1,48 +1,48 @@
 <div align="center">
 
-  <img src="Skeleton-hacking.gif" width="280" alt="Skeleton hacking on a laptop" />
+  <img src="Skeleton-hacking.gif" width="280" alt="Esqueleto hackeando em um notebook" />
 <br>
   <b> <kbd>アリス</kbd> </b>
   <samp>
     <br>
-  Hi there! I'm <b> Alisson Oliveira👋</b>
+  Olá! Eu sou o <b> Alisson Oliveira👋</b>
   </samp>
   <br>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=B45CFF&center=true&vCenter=true&width=700&lines=Be+welcome%21;Cybersecurity+Enthusiast;Blue+Team+%7C+Web+Security;Security+Monitoring+%26+Analysis;Learning+%E2%80%A2+Building+%E2%80%A2+Securing;" alt="Cybersecurity animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=B45CFF&center=true&vCenter=true&width=700&lines=Seja+bem-vindo%21;Entusiasta+de+Ciberseguran%C3%A7a;Blue+Team+%7C+Seguran%C3%A7a+Web;Monitoramento+e+An%C3%A1lise+de+Seguran%C3%A7a;Aprendendo+%E2%80%A2+Construindo+%E2%80%A2+Protegendo;" alt="Apresentação animada sobre cibersegurança" />
 
-  <p>Cybersecurity | Blue Team | Web Application Security</p>
+  <p>Cibersegurança | Blue Team | Segurança de Aplicações Web</p>
 
 </div>
 
 <p align="center">
-  Developing practical skills in cybersecurity through hands-on learning, technical experimentation, and continuous improvement.
+  Desenvolvendo habilidades práticas em cibersegurança por meio de aprendizado hands-on, experimentação técnica e melhoria contínua.
 </p>
 
-## 🇧🇷 Sobre mim
+## 👋 Sobre mim
 
-Construindo minha trajetória em Cybersecurity, com interesse em segurança defensiva, segurança de aplicações e infraestrutura. Utilizo laboratórios práticos para desenvolver habilidades, testar ferramentas e compartilhar meu aprendizado.
+Construindo minha trajetória em Cibersegurança, com interesse em segurança defensiva, segurança de aplicações e infraestrutura. Utilizo laboratórios práticos para desenvolver habilidades, testar ferramentas e compartilhar meu aprendizado.
 <br>
 
-## 🧰 Technologies & Tools
+## 🧰 Tecnologias e Ferramentas
 
 <div align="center">
 
-**Security & Monitoring**
+**Segurança e Monitoramento**
 
 ![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat-square&logo=wazuh&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
 ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white)
 
-**Systems & Infrastructure**
+**Sistemas e Infraestrutura**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 
-**Development & Version Control**
+**Desenvolvimento e Controle de Versão**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
@@ -51,7 +51,7 @@ Construindo minha trajetória em Cybersecurity, com interesse em segurança defe
 
 </div>
 
-## 🚀 Projects
+## 🚀 Projetos
 
 <div align="center">
 
@@ -59,7 +59,7 @@ Construindo minha trajetória em Cybersecurity, com interesse em segurança defe
 
 </div>
 
-## 📫 Contact
+## 📫 Contato
 
 <div align="center">
 
@@ -71,6 +71,6 @@ Construindo minha trajetória em Cybersecurity, com interesse em segurança defe
 
 <div align="center">
 
-**Learning by doing. Securing by understanding.**
+**Aprendendo na prática. Protegendo com entendimento.**
 
 </div>
