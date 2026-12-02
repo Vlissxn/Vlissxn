@@ -21,7 +21,7 @@
 
 ## 👋 Sobre mim
 
-Construindo minha trajetória em Cibersegurança, com interesse em segurança defensiva, segurança de aplicações e infraestrutura. Utilizo laboratórios práticos para desenvolver habilidades, testar ferramentas e compartilhar meu aprendizado.
+Analista de Suporte de TI (N1/N2) em transição para SOC. No dia a dia lido com gestão de acessos e tratamento de incidentes; nos estudos, monto laboratórios de segurança defensiva e documento tudo aqui.
 <br>
 
 ## 🧰 Tecnologias e Ferramentas
@@ -55,7 +55,7 @@ Construindo minha trajetória em Cibersegurança, com interesse em segurança de
 
 <div align="center">
 
-[![Cybersecurity Labs](https://img.shields.io/badge/Cybersecurity_Labs-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vlissxn/cybersecurity-labs)
+[![Ver Projetos](https://img.shields.io/badge/Ver_Projetos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vlissxn/projetos)
 
 </div>
 
